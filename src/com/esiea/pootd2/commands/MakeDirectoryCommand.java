@@ -1,9 +1,8 @@
 package com.esiea.pootd2.commands;
 
+import com.esiea.pootd2.models.FolderInode;
 import java.util.Arrays;
 import java.util.List;
-
-import com.esiea.pootd2.models.FolderInode;
 
 public class MakeDirectoryCommand extends Command {
     private final FolderInode currentFolder;

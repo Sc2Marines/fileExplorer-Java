@@ -1,4 +1,4 @@
-package com.esiea.pootd2.commands;
+ package com.esiea.pootd2.commands;
 
 public class ClearCommand extends Command {
 

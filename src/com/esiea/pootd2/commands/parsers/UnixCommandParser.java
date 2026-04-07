@@ -1,14 +1,13 @@
 package com.esiea.pootd2.commands.parsers;
 
-import java.util.List;
-import java.util.Map;
-import java.util.function.Supplier;
+import com.esiea.pootd2.commands.*;
+import com.esiea.pootd2.models.FolderInode;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
-
-import com.esiea.pootd2.commands.*;
-import com.esiea.pootd2.models.FolderInode;
+import java.util.List;
+import java.util.Map;
+import java.util.function.Supplier;
 
 public class UnixCommandParser implements ICommandParser {
     
@@ -17,7 +16,6 @@ public class UnixCommandParser implements ICommandParser {
     private FolderInode curFolder;
     private List<String> parsedCommand;
     private String arg1 = "";
-
     /**
      * The constructor of the parser, initialise a map of all commands available
      */
@@ -93,5 +91,4 @@ public class UnixCommandParser implements ICommandParser {
             }
         }
     }
-
 }
